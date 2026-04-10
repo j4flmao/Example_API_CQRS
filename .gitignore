@@ -1,0 +1,89 @@
+# .NET
+bin/
+obj/
+out/
+*.user
+*.userosscache
+*.userprefs
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.sln.docstates
+*.Cache
+Package*
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Package
+**/bin/
+**/obj/
+
+# User files
+appsettings.*.json
+!appsettings.json
+!appsettings.Development.json
+
+# Secrets
+appsettings.*.json
+*.local.json
+
+# Entity Framework
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Test results
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# Azure Functions
+local.settings.json
+
+# Webpublish
+/publish/
+/publishrized/
+
+# Secrets
+*.pfx
+*.key
+*.pem
+
+# Debug
+.vs/
